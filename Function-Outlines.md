@@ -27,10 +27,6 @@ if(xstring_compare(ex1, ex2)) {
 
 <br>
 
-***
-
-<br>
-
 ### [`xstring_concat(...)`](https://github.com/pngsequence/gms2-xstring/blob/main/scripts/xstring_concat/xstring_concat.gml)
 > Concatenates multiple strings and/or characters together.
 
@@ -49,9 +45,6 @@ var line = xstring_concat("My name is ", name, ".You killed my father. Prepare t
 
 <br>
 
-***
-
-<br>
 
 ### [`xstring_contains(str, substr)`](https://github.com/pngsequence/gms2-xstring/blob/main/scripts/xstring_contains/xstring_contains.gml)
 > Returns true if a string contains another string.
@@ -75,10 +68,6 @@ if(xstring_contains(favorite_color, "red")) {
 
 <br>
 
-***
-
-<br>
-
 ### [`xstring_count(str, substr)`](https://github.com/pngsequence/gms2-xstring/blob/main/scripts/xstring_count/xstring_count.gml)
 > Returns the amount of times a substring appears inside the given string.
 
@@ -97,9 +86,5 @@ var apples = xstring_count(check, "apple");
 var bananas = xstring_count(check, "banana");
 
 ```
-
-<br>
-
-***
 
 <br>
