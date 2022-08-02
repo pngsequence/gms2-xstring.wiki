@@ -6,7 +6,7 @@
 | `str1` | The first string to compare. |
 | `str2` | The second string to compare. |
 
-#### Example:
+Example:
 
 ```c#
 
@@ -38,7 +38,7 @@ if(xstring_compare(ex1, ex2)) {
 | ------------- | ------------- |
 | `...` | Takes an arbitrary amount of parameters. |
 
-#### Example:
+Example:
 
 ```c#
 
@@ -61,7 +61,7 @@ var line = xstring_concat("My name is ", name, ".You killed my father. Prepare t
 | `str` | The string to check against. |
 | `substr` | The string to look for. |
 
-#### Example:
+Example:
 
 ```c#
 
