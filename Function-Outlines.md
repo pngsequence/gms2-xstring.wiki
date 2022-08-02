@@ -78,3 +78,28 @@ if(xstring_contains(favorite_color, "red")) {
 ***
 
 <br>
+
+### [`xstring_count(str, substr)`](https://github.com/pngsequence/gms2-xstring/blob/main/scripts/xstring_count/xstring_count.gml)
+> Returns the amount of times a substring appears inside the given string.
+
+| Parameter  | Description |
+| ------------- | ------------- |
+| `str` | The string to check against. |
+| `substr` | The string to count for. |
+
+Example:
+
+```c#
+
+var check = "apple banana apple apple banana apple";
+
+var apples = xstring_count(check, "apple");
+var bananas = xstring_count(check, "banana");
+
+```
+
+<br>
+
+***
+
+<br>
